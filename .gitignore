@@ -1,0 +1,17 @@
+# Credentials
+dbconfig.php
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker data volumes
+docker/mysql-data/
